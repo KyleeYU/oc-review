@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f7f7f2",
+  themeColor: "#f0f6ff",
 };
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
