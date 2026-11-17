@@ -144,7 +144,7 @@ export default function CategoryPage() {
         <div className="flex flex-col gap-5">
           {grouped.map(group => (
             <div key={group.letter}>
-              <div className="sticky top-[61px] z-10 -mx-1 mb-2 px-1 py-1 text-xs font-bold text-brand-600/70 uppercase tracking-widest bg-[#f6f7fb]/90 backdrop-blur-sm">
+              <div className="sticky top-[88px] max-[600px]:top-[72px] z-10 -mx-1 mb-2 px-1 py-1 text-xs font-bold text-brand-600/70 uppercase tracking-widest bg-[#f7f7f2]/95 backdrop-blur-sm">
                 {group.letter}
               </div>
               <div className="flex flex-col gap-2">
